@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">SAP · Search &amp; Retrieval</title><desc id="desc">Lexical baselines, neural retrieval, and evaluation.</desc>
+<rect width="1200" height="280" rx="12" fill="#F5F3ED"/>
+<path d="M0 0H1200" stroke="#365C80" stroke-width="8"/>
+<g fill="none" stroke="#DEDCD4" stroke-width="1"><path d="M890 0V280M950 0V280M1010 0V280M1070 0V280M1130 0V280M850 40H1200M850 100H1200M850 160H1200M850 220H1200"/></g>
+<g fill="none" stroke="#365C80" stroke-width="2"><path d="M902 198L955 112L1030 165L1100 69L1160 118M955 112L1080 233L1160 118M1030 165L1080 233"/></g>
+<g fill="#365C80"><circle cx="902" cy="198" r="6"/><circle cx="955" cy="112" r="9"/><circle cx="1030" cy="165" r="6"/><circle cx="1100" cy="69" r="6"/><circle cx="1160" cy="118" r="9"/><circle cx="1080" cy="233" r="6"/></g>
+<text x="46" y="62" fill="#365C80" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3">01 / INFORMATION RETRIEVAL</text>
+<text x="44" y="139" fill="#182B35" font-family="Georgia, serif" font-size="49">SAP · Search &amp; Retrieval</text>
+<text x="46" y="190" fill="#52616A" font-family="Arial, Helvetica, sans-serif" font-size="20">Lexical baselines, neural retrieval, and evaluation.</text>
+<path d="M46 224H120" stroke="#365C80" stroke-width="3"/>
+<text x="136" y="230" fill="#52616A" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2">SEWON KIM · RESEARCH &amp; ENGINEERING</text></svg>
