@@ -4,13 +4,11 @@
 
 **Information retrieval · Lexical baselines, neural retrieval, and reranking**
 
-An inspectable retrieval pipeline for studying where ranking methods help and where they fail. The project implements an inverted index and lexical rankers, adds pretrained sparse/dense retrievers, and exposes search and evaluation through Streamlit and CLI tools.
+Custom BM25 and TF-IDF, pretrained SPLADE and dense retrieval, and optional cross-encoder reranking. Streamlit for inspecting results; TREC runs for evaluation.
 
 [한국어 설명](./README.ko.md) · [Evaluation notes](./docs/evaluation.md) · [Project report](./PROJECT_REPORT.md)
 
-## Why this project
-
-Retrieval quality depends on the corpus, candidate set, and evaluation metric. SAP makes these choices visible: BM25 and TF-IDF provide lexical baselines, SPLADE and dense embeddings add neural alternatives, and an optional cross-encoder reranks candidate documents.
+## Methods
 
 | Layer | Implementation |
 | :--- | :--- |
@@ -38,7 +36,7 @@ flowchart TD
 
 [Search orchestration](./src/searcher.py) keeps method selection separate from indexing and ranking. Lexical indexing/ranking is custom code; pretrained neural models and their frameworks are external dependencies.
 
-## Try it in seconds
+## Run the small demo
 
 ```bash
 git clone https://github.com/andimsewon/ir_project.git
@@ -97,7 +95,7 @@ streamlit run app_eval.py
 
 The evaluator saves run files and metric summaries under `results/`. Neural methods require their corresponding indices; standard evaluation requires `pytrec_eval`.
 
-### A useful negative result
+### Reported results
 
 The earlier README recorded the following BM25/reranker comparison. These are **historically reported values**, not a new experiment; raw runs and an environment manifest are not committed in the current repository.
 
